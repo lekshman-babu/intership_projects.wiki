@@ -1,0 +1,5 @@
+## Open Questions for Lexman
+
+- What is document similarity
+- What technologies/tools will you use to gather data
+- What technologies/tools will you use to implement the project? Why?
