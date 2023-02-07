@@ -1,6 +1,6 @@
 Welcome to the intership_projects wiki!
 
-[[Projects]]
-[[Resources]]
-[[Project Log]]
-[[Deliverables]]
+- [[Log]]
+- [[Projects]]
+- [[Resources]]
+- [[Deliverables]]
